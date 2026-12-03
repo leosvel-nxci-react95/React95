@@ -93,5 +93,7 @@
       "commitMessage": "chore(release): publish :floppy_disk: :tada: [skip ci]",
       "tag": true
     }
-  }
+  },
+  "nxCloudId": "6b116ab6d570c8bb649da9ee",
+  "nxCloudUrl": "https://staging.nx.app"
 }
