@@ -23,6 +23,11 @@ workflows:
       - name: 'Check formatting'
         script: |
           yarn nx format:check
+      # From .github/workflows/nx.yml (job agents)
+      # test-storybook runs the stories in Chromium (see packages/core/vitest.config.mjs)
+      - name: 'Install Chromium'
+        script: |
+          npx playwright install --with-deps chromium
       # From .github/workflows/nx.yml (job pr)
       - name: 'Run affected lint, test, build, test-storybook, build-storybook'
         script: |
